@@ -1,0 +1,13 @@
+# GitHub Pages: https://secondwindlimited.github.io/awesome-tarot-resources/
+title: "Awesome Tarot Resources"
+description: "A curated list of tarot apps, open tarot datasets and APIs, developer tools and learning resources."
+url: https://secondwindlimited.github.io
+baseurl: /awesome-tarot-resources
+lang: en
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+author:
+  name: SECOND WIND LIMITED
+  url: https://secondwindltd.xyz/
